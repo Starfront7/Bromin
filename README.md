@@ -40,7 +40,7 @@ Di laptop yang dipakai buat tes, Bromin lebih hemat sekitar 57%. Ini cuma sekali
 
 Butuh Microsoft Edge WebView2 Runtime, biasanya sudah ada di Windows 10/11.
 
-Sekarang sudah tersedia Versi rustnya silahkan cek kembali (installers/Bromin-Rust.exe)
+***Sekarang sudah tersedia Versi rustnya silahkan cek kembali (installer/Bromin-Rust.exe)***
 ## $\color{#8E44AD}{\textsf{Mau ikut kembangkan?}}$
 
 Pasang .NET 10 SDK, lalu jalankan:
